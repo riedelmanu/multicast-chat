@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "MulticastChat.Node/1.0.0": {
+        "dependencies": {
+          "MulticastChat.Common": "1.0.0"
+        },
+        "runtime": {
+          "MulticastChat.Node.dll": {}
+        }
+      },
+      "MulticastChat.Common/1.0.0": {
+        "runtime": {
+          "MulticastChat.Common.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "MulticastChat.Node/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "MulticastChat.Common/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

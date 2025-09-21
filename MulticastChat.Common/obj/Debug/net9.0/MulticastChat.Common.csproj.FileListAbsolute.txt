@@ -1,0 +1,11 @@
+C:\Users\Manuel\source\repos\multicast-chat\MulticastChat.Common\bin\Debug\net9.0\MulticastChat.Common.deps.json
+C:\Users\Manuel\source\repos\multicast-chat\MulticastChat.Common\bin\Debug\net9.0\MulticastChat.Common.dll
+C:\Users\Manuel\source\repos\multicast-chat\MulticastChat.Common\bin\Debug\net9.0\MulticastChat.Common.pdb
+C:\Users\Manuel\source\repos\multicast-chat\MulticastChat.Common\obj\Debug\net9.0\MulticastChat.Common.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Manuel\source\repos\multicast-chat\MulticastChat.Common\obj\Debug\net9.0\MulticastChat.Common.AssemblyInfoInputs.cache
+C:\Users\Manuel\source\repos\multicast-chat\MulticastChat.Common\obj\Debug\net9.0\MulticastChat.Common.AssemblyInfo.cs
+C:\Users\Manuel\source\repos\multicast-chat\MulticastChat.Common\obj\Debug\net9.0\MulticastChat.Common.csproj.CoreCompileInputs.cache
+C:\Users\Manuel\source\repos\multicast-chat\MulticastChat.Common\obj\Debug\net9.0\MulticastChat.Common.dll
+C:\Users\Manuel\source\repos\multicast-chat\MulticastChat.Common\obj\Debug\net9.0\refint\MulticastChat.Common.dll
+C:\Users\Manuel\source\repos\multicast-chat\MulticastChat.Common\obj\Debug\net9.0\MulticastChat.Common.pdb
+C:\Users\Manuel\source\repos\multicast-chat\MulticastChat.Common\obj\Debug\net9.0\ref\MulticastChat.Common.dll

@@ -1,0 +1,14 @@
+C:\Users\Manuel\source\repos\multicast-chat\ClienteExterno\bin\Debug\net9.0\ClienteExterno.exe
+C:\Users\Manuel\source\repos\multicast-chat\ClienteExterno\bin\Debug\net9.0\ClienteExterno.deps.json
+C:\Users\Manuel\source\repos\multicast-chat\ClienteExterno\bin\Debug\net9.0\ClienteExterno.runtimeconfig.json
+C:\Users\Manuel\source\repos\multicast-chat\ClienteExterno\bin\Debug\net9.0\ClienteExterno.dll
+C:\Users\Manuel\source\repos\multicast-chat\ClienteExterno\bin\Debug\net9.0\ClienteExterno.pdb
+C:\Users\Manuel\source\repos\multicast-chat\ClienteExterno\obj\Debug\net9.0\ClienteExterno.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Manuel\source\repos\multicast-chat\ClienteExterno\obj\Debug\net9.0\ClienteExterno.AssemblyInfoInputs.cache
+C:\Users\Manuel\source\repos\multicast-chat\ClienteExterno\obj\Debug\net9.0\ClienteExterno.AssemblyInfo.cs
+C:\Users\Manuel\source\repos\multicast-chat\ClienteExterno\obj\Debug\net9.0\ClienteExterno.csproj.CoreCompileInputs.cache
+C:\Users\Manuel\source\repos\multicast-chat\ClienteExterno\obj\Debug\net9.0\ClienteExterno.dll
+C:\Users\Manuel\source\repos\multicast-chat\ClienteExterno\obj\Debug\net9.0\refint\ClienteExterno.dll
+C:\Users\Manuel\source\repos\multicast-chat\ClienteExterno\obj\Debug\net9.0\ClienteExterno.pdb
+C:\Users\Manuel\source\repos\multicast-chat\ClienteExterno\obj\Debug\net9.0\ClienteExterno.genruntimeconfig.cache
+C:\Users\Manuel\source\repos\multicast-chat\ClienteExterno\obj\Debug\net9.0\ref\ClienteExterno.dll
